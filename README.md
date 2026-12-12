@@ -52,7 +52,7 @@ Telemetry
 Verification spans mathematical and component behavior, subsystem behavior, cross-subsystem integration, and deterministic mission-level requirements.
 
 Public Showcase
-This repository is a public visualization of selected LITHOSYNAXIS™ capabilities.
+This repository is a public visualization of select capabilities.
 
 The complete implementation, private source repository, internal architecture, and protected technical material are not included in this repository.
 
@@ -66,4 +66,3 @@ Theoretical Physicist | Computational & AI Systems Architect
 LITHOSYNAXIS™ was independently designed and developed by Dain Elias Ross.
 
 © 2026 Dain Elias Ross. All rights reserved.
-LITHOSYNAXIS™
